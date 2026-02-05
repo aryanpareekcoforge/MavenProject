@@ -1,0 +1,7 @@
+18:43:43.119 [main] DEBUG stepsDefinations.Validating - url is launched
+18:43:43.170 [main] DEBUG stepsDefinations.Validating - Maximised has happend
+18:43:48.316 [main] DEBUG stepsDefinations.Validating - Checkbox is  clicked 
+18:43:51.376 [main] DEBUG stepsDefinations.Validating - Price filter is selected
+18:43:54.622 [main] DEBUG stepsDefinations.Validating - Dropdown is selectedAbove ₹70
+18:44:00.701 [main] DEBUG stepsDefinations.Validating - Above Ended
+18:44:00.701 [main] DEBUG stepsDefinations.Validating - Code ended 
